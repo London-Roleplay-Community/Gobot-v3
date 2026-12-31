@@ -7,3 +7,7 @@ The bot uses slash commands and ComponentsV2. It's fairly simple to understand. 
 
 ### Installation
 Git clone our repository, fill out your environment variables, install https://taskfile.dev[Taskfile], and then run `task dev`
+
+
+# Archived:
+I lost the files to this and I don't want to setup again. Alongside this, this bot had lots of issues that I don't want to fix. 
